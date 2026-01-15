@@ -64,4 +64,4 @@ Our trained model achieves impressive accuracy in recognizing numeric characters
 This project is **open-source**—feel free to modify, improve, and contribute!
 
 ## 👨‍💻 Author
-🚀 Developed with passion by Vatsal. Let's revolutionize vehicle recognition together! 🚗✨
+Let's revolutionize vehicle recognition together! 🚗✨
